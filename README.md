@@ -18,7 +18,8 @@ Java Projects:
 
 - [ConsoleJavaEngine](https://github.com/CaptainSly/ConsoleJavaEngine) - A Terminal or Console "Game" Engine written with Lanterna. Inspired by [Javidx9](https://github.com/OneLoneCoder/Javidx9)'s olcConsoleGameEngine. It has a working release too!
 - [JavaFX-Raycast](https://github.com/CaptainSly/JavaFX-Raycast) - A raycaster like Wolfenstein written in Java using JavaFX's Canvas.
-- [Mitochondrial Engine](https://github.com/CaptainSly/Mitochondrial-Engine) - A Native Java PC Port of Parasite Eve on the PS1. 
+- [Mitochondrial Engine](https://github.com/CaptainSly/Mitochondrial-Engine) - A Native Java PC Port of Parasite Eve on the PS1.
+- [Blazing Medal Engine](https://github.com/CaptainSly/Blazing-Medal-Engine) - A Native Java PC Port of Fire Emblem Sacred Stones on the GBA
 
 Here are some Lua Projects that I've made:
 
